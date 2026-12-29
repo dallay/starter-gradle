@@ -25,7 +25,7 @@ pluginManagement {
 dependencyResolutionManagement {
   repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
   repositories {
-    mavenLocal()
+    if (providers.gradleProperty("useMavenLocal").orNull == "true") mavenLocal()
     // https://status.maven.org/
     mavenCentral() // https://repo1.maven.org/maven2
     maven {
