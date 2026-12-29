@@ -14,6 +14,7 @@ val nodeDir = isolated.rootProject.projectDirectory.dir(".gradle/nodejs")
 node {
   download.set(true)
   version.set(nodeVersion)
+  pnpmVersion.set("10.34.10")
   distBaseUrl.set(null)
   workDir.set(nodeDir)
   nodeProjectDir.set(file("website"))
