@@ -52,12 +52,7 @@ runtimeClasspath - Runtime classpath of 'main'.
 |    |         +--- org.springframework.boot:spring-boot:4.1.0-M1 (*)
 |    |         \--- tools.jackson.core:jackson-databind:3.0.4
 |    |              +--- com.fasterxml.jackson.core:jackson-annotations:2.20
-|    |              +--- tools.jackson.core:jackson-core:3.0.4
-|    |              |    \--- tools.jackson:jackson-bom:3.0.4
-|    |              |         +--- com.fasterxml.jackson.core:jackson-annotations:2.20 (c)
-|    |              |         +--- tools.jackson.core:jackson-core:3.0.4 (c)
-|    |              |         \--- tools.jackson.core:jackson-databind:3.0.4 (c)
-|    |              \--- tools.jackson:jackson-bom:3.0.4 (*)
+|    |              \--- tools.jackson.core:jackson-core:3.0.4
 |    +--- org.springframework.boot:spring-boot-starter-tomcat:4.1.0-M1
 |    |    +--- org.springframework.boot:spring-boot-starter:4.1.0-M1 (*)
 |    |    +--- org.springframework.boot:spring-boot-starter-tomcat-runtime:4.1.0-M1
