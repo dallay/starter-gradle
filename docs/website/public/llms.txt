@@ -1,0 +1,19 @@
+# Starter Gradle
+
+> A JVM project starter template with centralized Gradle build logic, Kotlin and Java support, version catalogs, and integrated code quality tooling.
+
+## Documentation
+
+- [Overview](https://dallay.github.io/starter-gradle/en/): The template and its key features.
+- [Getting started](https://dallay.github.io/starter-gradle/en/guides/getting-started/): Set up a new project.
+- [Project structure](https://dallay.github.io/starter-gradle/en/guides/structure/): Layout of modules and build logic.
+- [Features](https://dallay.github.io/starter-gradle/en/guides/features/): Included tools and integrations.
+- [Architecture](https://dallay.github.io/starter-gradle/en/guides/architecture/): Design of the Gradle build and project conventions.
+- [Configuration](https://dallay.github.io/starter-gradle/en/guides/configuration/): Configure build settings for a project.
+- [Customization](https://dallay.github.io/starter-gradle/en/guides/customization/): Adapt the template to your needs.
+- [Development](https://dallay.github.io/starter-gradle/en/guides/development/): Build, test, lint, and develop the project.
+- [Release](https://dallay.github.io/starter-gradle/en/guides/release/): Release workflow and versioning.
+
+## Optional
+
+- [Documentación en español](https://dallay.github.io/starter-gradle/es/): Spanish-language documentation.

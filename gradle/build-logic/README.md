@@ -137,7 +137,7 @@ And if you add custom tasks and advanced logic, you can add tests for that.
 ### Continuously build and report using GitHub Actions and Dependabot
 
 - `build.yaml` Configure GitHub to run builds and produce reports (
-  👉[inspect](https://github.com/jjohannes/gradle-project-setup-howto/actions/workflows/build.yaml)). Integrates with:
+  👉[inspect](https://codeberg.org/jjohannes/gradle-project-setup-howto/src/branch/main/.forgejo/workflows/build.yaml)). Integrates with:
   - [Develocity Build Scans](https://gradle.com/scans/gradle/) (👉[inspect](https://scans.gradle.com/s/h3odwhbjjd2qm))
   - [Gradle Remote Build Cache](https://docs.gradle.com/develocity/bcn/current/)
   - [Reposilite](https://reposilite.com/) (👉[inspect](https://repo.onepiece.software/#/snapshots))

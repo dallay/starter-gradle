@@ -9,6 +9,11 @@
 # Mend.io returns 403 Forbidden to bots
 ^https://www\.mend\.io/.*
 
+# Temporary (2026-12-29): these two DeepWiki URLs consistently return HTTP 429 to link checks.
+# Remove both exclusions when direct requests recover.
+^https://deepwiki\.com/badge\.svg$
+^https://deepwiki\.com/dallay/starter-gradle$
+
 # Checkstyle header file contains regex patterns that look like URLs
 gradle/configs/checkstyle/checkstyle-header-file\.txt
 
