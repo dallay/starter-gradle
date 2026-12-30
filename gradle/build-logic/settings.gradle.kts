@@ -30,7 +30,7 @@ dependencyResolutionManagement {
   versionCatalogs { create("libs", Action { from(files("../libs.versions.toml")) }) }
   repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
   repositories {
-    mavenLocal()
+    if (providers.gradleProperty("useMavenLocal").orNull == "true") mavenLocal()
     mavenCentral()
     maven {
       setUrl("https://central.sonatype.com/repository/maven-snapshots/")

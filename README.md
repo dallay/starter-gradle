@@ -132,6 +132,10 @@ Gradle [command-line usage help](https://docs.gradle.org/current/userguide/comma
 ./gradlew check                   # Run all checks
 ```
 
+### Local Maven artifacts
+
+Remote repositories are the default so dependency resolution and lockfiles match CI. For deliberate testing of locally published artifacts, opt in with `./gradlew -PuseMavenLocal=true <task>`. Do not use this flag for CI or lockfile generation.
+
 ### Initial Setup
 
 Make the Gradle wrapper executable:
